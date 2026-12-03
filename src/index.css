@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Bungee&display=swap');
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #ffe9be;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+}
+
+.app {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+  padding: 10px;
+  padding-top: 5px;
+}
+
+.entete {
+  text-align: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('Fond-MTP.webp');
+  background-size: cover;
+  background-position: center;
+  width: 100vw;
+  box-sizing: border-box;
+  margin-left: calc(50% - 50vw);
+  padding: 70px 15px 40px;
+  margin-bottom: 30px;
+}
+
+.titre {
+  font-family: 'Courgette', cursive;
+  font-size: 72px;
+  margin: 0;
+  margin-bottom: 5px;
+  color: #ffe9be;
+}
+
+.sous-titre {
+  margin-top: 20px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+}
+
+.jours {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto 40px;
+  justify-content: center;
+  gap: 10px;
+}
+
+.jour {
+  flex: 1;
+  padding: 14px 10px;
+  font-family: 'Bungee', sans-serif;
+  font-size: 16px;
+  background-color: white;
+  color: #333;
+  border: 2px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.jour:hover {
+  background-color: #f2f2f2;
+}
+
+.jour.actif {
+  background-color: #333;
+  color: #ffe9be;
+}
+
+.liste-concerts {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.carte {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-left: 7px solid gray;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  padding: 15px 18px;
+  margin-bottom: 18px;
+}
+
+.scene-atlas {
+  border-left-color: #e3263f;
+}
+.scene-echo {
+  border-left-color: royalblue;
+}
+.scene-rivage {
+  border-left-color: #f5c23a;
+}
+
+.horaire {
+  margin: 0;
+  font-weight: bold;
+  font-size: 15px;
+  color: #666;
+}
+
+.artiste {
+  font-family: 'Bungee', sans-serif;
+  font-size: 24px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.infos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.badge-scene,
+.style-musical {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.badge-scene {
+  color: white;
+}
+
+.style-musical {
+  border: 1px solid #999;
+  color: #555;
+}
+
+.scene-atlas .badge-scene {
+  background-color: #e3263f;
+}
+.scene-echo .badge-scene {
+  background-color: royalblue;
+}
+.scene-rivage .badge-scene {
+  background-color: #f5c23a;
+  color: #333;
+}
+
+.info-grp {
+  border: none;
+  background-color: #333;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: auto;
+  min-height: 44px;
+  color: #ffe9be;
+}
+
+.selectionne {
+  background-color: #fff7e3;
+  outline: 3px solid #333;
+}
+
+.selectionne .info-grp {
+  background-color: #ffe9be;
+  color: #333;
+  border: 2px solid #333;
+}
+
+.horaire {
+  text-transform: capitalize;
+}
+
+.total {
+  text-align: center;
+  font-family: 'Bungee', sans-serif;
+  font-size: 20px;
+  margin: 0 0 20px;
+}
